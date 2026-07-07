@@ -1,0 +1,139 @@
+{
+  "status": "OPTIMAL",
+  "objective": 191.94684380177625,
+  "best_bound": 191.94684380177628,
+  "mip_gap": 0.0,
+  "runtime_seconds": 46.55474730000424,
+  "node_count": 103223.0,
+  "solution_count": 9,
+  "routes": {
+    "TEAM_CENTRAL_1": [],
+    "TEAM_EASTERN_1": [
+      "C_H_16",
+      "C_H_15",
+      "C_H_8",
+      "C_H_14",
+      "C_H_9",
+      "C_H_6",
+      "C_H_13",
+      "C_H_5",
+      "C_H_3"
+    ],
+    "TEAM_WESTERN_1": [
+      "C_H_7",
+      "C_H_10",
+      "C_H_20",
+      "C_H_11",
+      "C_H_19",
+      "C_H_1",
+      "C_H_12",
+      "C_H_17",
+      "C_H_2",
+      "C_H_18",
+      "C_H_4"
+    ],
+    "TEAM_CENTRAL_2": []
+  },
+  "evaluation": {
+    "routes": [
+      {
+        "team_id": "TEAM_CENTRAL_1",
+        "stops": [],
+        "service_starts": [],
+        "return_minutes": 0.0,
+        "travel_minutes": 0.0,
+        "waiting_minutes": 0.0,
+        "total_lateness_minutes": 0.0,
+        "shift_overtime_minutes": 0.0,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "team_id": "TEAM_EASTERN_1",
+        "stops": [
+          "C_H_16",
+          "C_H_15",
+          "C_H_8",
+          "C_H_14",
+          "C_H_9",
+          "C_H_6",
+          "C_H_13",
+          "C_H_5",
+          "C_H_3"
+        ],
+        "service_starts": [
+          4.3793,
+          35.864,
+          66.2346,
+          102.7606,
+          133.8607,
+          173.38920000000002,
+          205.3445,
+          238.68980000000002,
+          275.9593
+        ],
+        "return_minutes": 314.45849999999996,
+        "travel_minutes": 44.4585,
+        "waiting_minutes": 0.0,
+        "total_lateness_minutes": 0.0,
+        "shift_overtime_minutes": 0.0,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "team_id": "TEAM_WESTERN_1",
+        "stops": [
+          "C_H_7",
+          "C_H_10",
+          "C_H_20",
+          "C_H_11",
+          "C_H_19",
+          "C_H_1",
+          "C_H_12",
+          "C_H_17",
+          "C_H_2",
+          "C_H_18",
+          "C_H_4"
+        ],
+        "service_starts": [
+          8.8395,
+          48.715,
+          95.5227,
+          130.5739,
+          167.0388,
+          206.4499,
+          253.06490000000002,
+          290.6218,
+          331.22360000000003,
+          381.44000000000005,
+          422.81890000000004
+        ],
+        "return_minutes": 477.48840000000007,
+        "travel_minutes": 147.4884,
+        "waiting_minutes": 0.0,
+        "total_lateness_minutes": 0.0,
+        "shift_overtime_minutes": 0.0,
+        "feasible": true,
+        "violations": []
+      },
+      {
+        "team_id": "TEAM_CENTRAL_2",
+        "stops": [],
+        "service_starts": [],
+        "return_minutes": 0.0,
+        "travel_minutes": 0.0,
+        "waiting_minutes": 0.0,
+        "total_lateness_minutes": 0.0,
+        "shift_overtime_minutes": 0.0,
+        "feasible": true,
+        "violations": []
+      }
+    ],
+    "total_travel_minutes": 191.94690000000003,
+    "total_lateness_minutes": 0.0,
+    "total_overtime_minutes": 0.0,
+    "feasible": true,
+    "violations": []
+  },
+  "lazy_cuts_added": 0
+}

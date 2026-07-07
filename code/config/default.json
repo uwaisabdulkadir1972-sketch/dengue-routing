@@ -1,0 +1,27 @@
+{
+  "shift_minutes": 480.0,
+  "red_deadline_minutes": 240.0,
+  "yellow_deadline_minutes": 480.0,
+  "red_service_minutes": 45.0,
+  "yellow_service_minutes": 30.0,
+  "red_case_threshold": 10,
+  "average_driving_speed_kmh": 30.0,
+  "road_distance_factor": 1.25,
+  "selected_depots": {
+    "D_CENTRAL": "Central Regional Office",
+    "D_EASTERN": "Eastern Regional Office",
+    "D_WESTERN": "Western Regional Office"
+  },
+  "teams": {
+    "TEAM_C1": "D_CENTRAL",
+    "TEAM_E1": "D_EASTERN",
+    "TEAM_E2": "D_EASTERN",
+    "TEAM_W1": "D_WESTERN"
+  },
+  "historical_team_counts": {
+    "161024-clusters.csv": 4,
+    "151019-clusters.csv": 6,
+    "200320-clusters.csv": 9,
+    "160126-clusters.csv": 13
+  }
+}

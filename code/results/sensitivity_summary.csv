@@ -1,0 +1,5 @@
+scenario,teams,service_multiplier,runs,best_objective,mean_objective,standard_deviation,mean_max_return_minutes,mean_minimum_red_slack_minutes,feasibility_rate
+baseline_4_teams,4,1.0,10,149.7565,153.0744,2.3916,385.9355,57.6077,1.0
+service_time_plus_25pct,4,1.25,10,150.565,156.1591,5.4877,439.562,30.968,1.0
+staffing_3_teams,3,1.0,10,152.9246,160.2104,9.1752,420.4248,29.7377,1.0
+staffing_5_teams,5,1.0,10,150.565,151.8739,2.3585,365.5701,60.5023,1.0

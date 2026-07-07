@@ -1,0 +1,11 @@
+instance,clusters,teams,method,feasible,travel_minutes,runtime_seconds,construction_details,error
+historical_151019_50_clusters,50,6,nearest_depot_greedy,True,616.9418,0.189428,"{""cross_depot_repair_customers"": 14}",
+historical_151019_50_clusters,50,6,priority_first_greedy,True,759.2148,0.126353,"{""load_balance_weight"": 0.0}",
+historical_160126_151_clusters,151,13,nearest_depot_greedy,True,1269.5178,5.669068,"{""cross_depot_repair_customers"": 59}",
+historical_160126_151_clusters,151,13,priority_first_greedy,True,1336.5053,4.17661,"{""load_balance_weight"": 0.1}",
+historical_161024_20_clusters,20,4,nearest_depot_greedy,True,223.9749,0.010706,"{""cross_depot_repair_customers"": 4}",
+historical_161024_20_clusters,20,4,priority_first_greedy,True,310.1962,0.009401,"{""load_balance_weight"": 0.0}",
+historical_200320_101_clusters,101,9,nearest_depot_greedy,True,651.3,1.467991,"{""cross_depot_repair_customers"": 30}",
+historical_200320_101_clusters,101,9,priority_first_greedy,True,843.4851,1.537529,"{""load_balance_weight"": 0.1}",
+live_2026_06_26_17_clusters,17,4,nearest_depot_greedy,True,163.2536,0.005652,"{""cross_depot_repair_customers"": 0}",
+live_2026_06_26_17_clusters,17,4,priority_first_greedy,True,169.2136,0.004602,"{""load_balance_weight"": 0.0}",

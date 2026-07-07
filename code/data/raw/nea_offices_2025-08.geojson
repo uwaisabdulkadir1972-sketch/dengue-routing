@@ -1,0 +1,306 @@
+{
+	"type" : "FeatureCollection",
+	"name" : "NEAOFFICES",
+	"features" : [
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83631834015314, 1.3105427722205667 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2561,
+				"ADDRESSBLOCKHOUSENUMBER" : "40",
+				"ADDRESSBUILDINGNAME" : "Environment Building",
+				"ADDRESSFLOORNUMBER" : null,
+				"ADDRESSPOSTALCODE" : "228231",
+				"ADDRESSSTREETNAME" : "Scotts Road",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "NEA is the leading public organisation, under the Ministry of the Environment and Water Resources, responsible for ensuring a clean and green environment, and the sustainable development of Singapore.",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 28333.84512,
+				"LANDYADDRESSPOINT" : 32538.67917,
+				"NAME" : "National Environment Agency - HQ",
+				"PHOTOURL" : null,
+				"INC_CRC" : "BC92F8AA6684205F",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : null
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.80696501550683, 1.286025265216138 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2562,
+				"ADDRESSBLOCKHOUSENUMBER" : "4545",
+				"ADDRESSBUILDINGNAME" : null,
+				"ADDRESSFLOORNUMBER" : null,
+				"ADDRESSPOSTALCODE" : "159466",
+				"ADDRESSSTREETNAME" : "Jalan Bukit Merah",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "Create a high standard of public health that is sustainable and enjoyed by everyone living within the boundary of Central Community Development Council (CDC)",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 25067.06858,
+				"LANDYADDRESSPOINT" : 29827.6746,
+				"NAME" : "Central Regional Office",
+				"PHOTOURL" : null,
+				"INC_CRC" : "7B6B720525EED4A5",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : null
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.87868064131902, 1.3261487365538078 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2563,
+				"ADDRESSBLOCKHOUSENUMBER" : "70",
+				"ADDRESSBUILDINGNAME" : null,
+				"ADDRESSFLOORNUMBER" : null,
+				"ADDRESSPOSTALCODE" : "347810",
+				"ADDRESSSTREETNAME" : "Tannery Lane",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "Create a high standard of public health that is sustainable and enjoyed by everyone living within the boundary of North East and South East Community Development Council (CDC)",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 33048.33871,
+				"LANDYADDRESSPOINT" : 34264.3526,
+				"NAME" : "Eastern Regional Office",
+				"PHOTOURL" : null,
+				"INC_CRC" : "6FC576FE7A7DBA43",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : null
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83916083187025, 1.361321322859267 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2564,
+				"ADDRESSBLOCKHOUSENUMBER" : "174",
+				"ADDRESSBUILDINGNAME" : null,
+				"ADDRESSFLOORNUMBER" : null,
+				"ADDRESSPOSTALCODE" : "575715",
+				"ADDRESSSTREETNAME" : "Sin Ming Drive",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "Create a high standard of public health that is sustainable and enjoyed by everyone living within the boundary of North East and South East Community Development Council (CDC)",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 28650.1743,
+				"LANDYADDRESSPOINT" : 38153.51192,
+				"NAME" : "Eastern Regional Office (Satellite Office)",
+				"PHOTOURL" : null,
+				"INC_CRC" : "C01FCED8623E8F2C",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : null
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.76922409731529, 1.3212732207403002 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2565,
+				"ADDRESSBLOCKHOUSENUMBER" : "5",
+				"ADDRESSBUILDINGNAME" : null,
+				"ADDRESSFLOORNUMBER" : null,
+				"ADDRESSPOSTALCODE" : "126787",
+				"ADDRESSSTREETNAME" : "Albert Winsemius Lane",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "Create a high standard of public health that is sustainable and enjoyed by everyone living within the boundary of North West and South West Community Development Council (CDC)",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 20866.91781,
+				"LANDYADDRESSPOINT" : 33725.28886,
+				"NAME" : "Western Regional Office",
+				"PHOTOURL" : null,
+				"INC_CRC" : "CA99A5A44756C984",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : null
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.99401724111841, 1.3745145293087104 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2566,
+				"ADDRESSBLOCKHOUSENUMBER" : "105",
+				"ADDRESSBUILDINGNAME" : "SATS Airfreight Terminal 2",
+				"ADDRESSFLOORNUMBER" : "4",
+				"ADDRESSPOSTALCODE" : "819462",
+				"ADDRESSSTREETNAME" : "Airport Cargo Road",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "The Port Health Section (PHS) plays a key role in preventing the introduction of infectious diseases into Singapore",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 45883.80386,
+				"LANDYADDRESSPOINT" : 39612.95019,
+				"NAME" : "Airport Health Office",
+				"PHOTOURL" : null,
+				"INC_CRC" : "EAA37DC793F9283A",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : "#04-08"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7917212593793, 1.304480538696292 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2567,
+				"ADDRESSBLOCKHOUSENUMBER" : "11",
+				"ADDRESSBUILDINGNAME" : "Helios Block",
+				"ADDRESSFLOORNUMBER" : "6",
+				"ADDRESSPOSTALCODE" : "138667",
+				"ADDRESSSTREETNAME" : "Biopolis Way",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "EHI is a public health laboratory run by NEA which conducts research, surveillance and risk assessment to acquire knowledge on environmental issues affecting public health",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 23370.59922,
+				"LANDYADDRESSPOINT" : 31868.38665,
+				"NAME" : "Environmental Health Institute",
+				"PHOTOURL" : null,
+				"INC_CRC" : "93CCAC1A29442ED0",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : "#06-05/08"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.9890664898199, 1.3549693823738496 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2568,
+				"ADDRESSBLOCKHOUSENUMBER" : "60",
+				"ADDRESSBUILDINGNAME" : "Changi Airport Terminal 2 Building",
+				"ADDRESSFLOORNUMBER" : "4",
+				"ADDRESSPOSTALCODE" : "819643",
+				"ADDRESSSTREETNAME" : "Airport Boulevard",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "MSS is the national authority on weather and climate. It provides valuable weather information and climate services to support public health and socioeconomic activities",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 45332.98407,
+				"LANDYADDRESSPOINT" : 37451.70289,
+				"NAME" : "Meteorological Services Singapore",
+				"PHOTOURL" : null,
+				"INC_CRC" : "AF6C1AC001631AD7",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : "Room 048-033"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.80696501550683, 1.286025265216138 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2569,
+				"ADDRESSBLOCKHOUSENUMBER" : "4545",
+				"ADDRESSBUILDINGNAME" : null,
+				"ADDRESSFLOORNUMBER" : null,
+				"ADDRESSPOSTALCODE" : "159466",
+				"ADDRESSSTREETNAME" : "Jalan Bukit Merah",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "The Port Health Section (PHS) plays a key role in preventing the introduction of infectious diseases into Singapore",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 25067.06858,
+				"LANDYADDRESSPOINT" : 29827.6746,
+				"NAME" : "Port Health Office",
+				"PHOTOURL" : null,
+				"INC_CRC" : "7B6B72058BB44231",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : null
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84850764289601, 1.3320548515988808 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2570,
+				"ADDRESSBLOCKHOUSENUMBER" : "480",
+				"ADDRESSBUILDINGNAME" : "HDB Hub",
+				"ADDRESSFLOORNUMBER" : "26,27",
+				"ADDRESSPOSTALCODE" : "310480",
+				"ADDRESSSTREETNAME" : "Lorong 6 Toa Payoh",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "HCG manages and enhances Singapore's hawker centres, ensuring that they continue to be places where people from all walks of life can enjoy affordable food in a clean and hygienic environment",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 29690.38502,
+				"LANDYADDRESSPOINT" : 34917.37953,
+				"NAME" : "Hawker Centres Group",
+				"PHOTOURL" : null,
+				"INC_CRC" : "520C7D3C4B7B375F",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : "#26-01, #27-01"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84850764289601, 1.3320548515988808 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2571,
+				"ADDRESSBLOCKHOUSENUMBER" : "480",
+				"ADDRESSBUILDINGNAME" : "HDB Hub",
+				"ADDRESSFLOORNUMBER" : "28",
+				"ADDRESSPOSTALCODE" : "310480",
+				"ADDRESSSTREETNAME" : "Lorong 6 Toa Payoh",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "DPC was formed to improve the cleaning standards and service quality in public areas maintained by government agencies by progressively incorporating higher performance standards and service delivery",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 29690.38502,
+				"LANDYADDRESSPOINT" : 34917.37953,
+				"NAME" : "Division of Public Cleanliness",
+				"PHOTOURL" : null,
+				"INC_CRC" : "520C7D3C497CF689",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : "#28-01"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.62059166352266, 1.2958985480317275 ]
+			},
+			"properties" : {
+				"OBJECTID" : 2572,
+				"ADDRESSBLOCKHOUSENUMBER" : "98",
+				"ADDRESSBUILDINGNAME" : null,
+				"ADDRESSFLOORNUMBER" : null,
+				"ADDRESSPOSTALCODE" : "637821",
+				"ADDRESSSTREETNAME" : "Tuas South Avenue 3",
+				"ADDRESSTYPE" : "F",
+				"DESCRIPTION" : "The Tuas Marine Transfer Station (TMTS) is an intermediate collection point for ash from waste-to-energy plants and non-incinerable waste before these are transported to Semakau Landfill",
+				"HYPERLINK" : "https://www.nea.gov.sg/corporate-functions/Contact-Us/location/offices-and-facilities",
+				"LANDXADDRESSPOINT" : 4325.309644,
+				"LANDYADDRESSPOINT" : 30920.39019,
+				"NAME" : "Tuas Marine Transfer Station",
+				"PHOTOURL" : null,
+				"INC_CRC" : "7B256CFDBF7A96EE",
+				"FMEL_UPD_D" : "20250815092301",
+				"ADDRESSUNITNUMBER" : null
+			}
+		}
+	]
+}

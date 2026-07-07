@@ -1,0 +1,11 @@
+{
+  "instance": "live_2026_06_26_17_clusters",
+  "seeds": [0, 1, 2, 3, 4],
+  "proposals": 5000,
+  "scenarios": {
+    "baseline_4_teams": {"service_multiplier": 1.0, "team_change": "none"},
+    "service_time_plus_25pct": {"service_multiplier": 1.25, "team_change": "none"},
+    "staffing_3_teams": {"service_multiplier": 1.0, "team_change": "remove_TEAM_E2"},
+    "staffing_5_teams": {"service_multiplier": 1.0, "team_change": "add_TEAM_E3"}
+  }
+}

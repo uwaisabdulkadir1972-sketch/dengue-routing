@@ -1,0 +1,29 @@
+{
+  "purpose": "Final comparison using identical neighbourhoods and proposal budgets",
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "instances": {
+    "live_2026_06_26_17_clusters": {"proposals": 10000},
+    "historical_161024_20_clusters": {"proposals": 10000},
+    "historical_151019_50_clusters": {"proposals": 5000},
+    "historical_200320_101_clusters": {"proposals": 5000},
+    "historical_160126_151_clusters": {"proposals": 3000}
+  },
+  "initial_solutions": ["nearest_depot_greedy", "priority_first_greedy"],
+  "algorithms": ["improving_local_search", "simulated_annealing"],
+  "sa": {
+    "initial_uphill_acceptance": 0.8,
+    "final_temperature_ratio": 0.01,
+    "calibration_samples": 200,
+    "reheat_after_fraction": 0.2,
+    "reheat_ratio": 0.2,
+    "max_reheats": 2
+  },
+  "reporting": [
+    "best_objective",
+    "mean_objective",
+    "standard_deviation",
+    "mean_runtime",
+    "feasibility_rate",
+    "gurobi_gap_when_available"
+  ]
+}
